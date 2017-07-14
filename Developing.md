@@ -14,14 +14,14 @@ This group contains the code in the following packages:
 * _org.terasology.combatSystem.event_  
 * _org.terasology.combatSystem.systems_  
   
-For those who want to find out about the specific functionalities contained in this category: [Default](https://github.com/Terasology/CombatSystem/wiki/Developing/Default)  
+For those who want to find out about the specific functionalities contained in this category: [Default](https://github.com/Terasology/CombatSystem/wiki/Default)  
   
 ### Hurting  
 It contains the systems and functionalities that are used for hurting an entity.  
 This group contains the code in the following packages:  
 * _org.terasology.combatSystem.hurting_  
   
-For those who want to find out about the specific functionalities contained in this category: [Hurting](https://github.com/Terasology/CombatSystem/wiki/Developing/Hurting)  
+For those who want to find out about the specific functionalities contained in this category: [Hurting](https://github.com/Terasology/CombatSystem/wiki/Hurting)  
   
 ### Physics  
 It contains the systems and functionalities that are used to define the physics rules/constraints that the weapons will follow in the game.    
@@ -30,7 +30,7 @@ This group contains the code in the following packages:
 * _org.terasology.combatSystem.physics.event_  
 * _org.terasology.combatSystem.physics.systems_  
   
-For those who want to find out about the specific functionalities contained in this category: [Physics](https://github.com/Terasology/CombatSystem/wiki/Developing/Physics)  
+For those who want to find out about the specific functionalities contained in this category: [Physics](https://github.com/Terasology/CombatSystem/wiki/Physics)  
   
 ### Weapon Features  
 It contains the systems and functionalities to define the abilities of weapons in the game.  
@@ -40,5 +40,5 @@ This group contains the code in the following packages:
 * _org.terasology.combatSystem.weaponFeatures.systems_  
 * _org.terasology.combatSystem.weaponFeatures.systems.collisionHandling_  
   
-For those who want to find out about the specific functionalities contained in this category: [Weapon Features](https://github.com/Terasology/CombatSystem/wiki/Developing/Weapon_Features)  
+For those who want to find out about the specific functionalities contained in this category: [Weapon Features](https://github.com/Terasology/CombatSystem/wiki/Weapon-Features)  
   
