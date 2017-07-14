@@ -1,5 +1,5 @@
 # Functionalities  
-Functionalities in the Default category are:  
+Functionalities in the Physics category are:  
   
 * **Mass**  
 This functionality can be used to specify the mass for an entity to make use of the physics.  
