@@ -6,7 +6,7 @@ This functionality can be used to hurt any entity that has `HealthComponent` wit
 To use this functionality, make use of `HurtingComponent`. The `HurtingComponent` in a weapon will specify the amount and damage type that is to be inflicted on the target entity. Trigger the `HurtEvent` on the weapon whenever you wish to damage another entity, with the other entity/target info added to the `HurtEvent`.  
   
 * **Random Damage**  
-This functionality can be used to hurt any entity that has `HealthComponent` with the a random amount of damage that is within the specified range.  
+This functionality can be used to hurt any entity that has `HealthComponent` with a random amount of damage that is within the specified range.  
 To use this functionality, make use of `RandomDamageComponent`. This component in a weapon will specify the range between which the random damage amount is chosen. Trigger the `HurtEvent` on the weapon whenever you wish to damage another entity, with the other entity/target info added to the `HurtEvent`. Note that `HurtingComponent` is necessary for the damage to be inflicted as the chosen amount of damage is stored in the `HurtingComponent` with the initially specified damage type.  
   
 * **Critical Damage**  
