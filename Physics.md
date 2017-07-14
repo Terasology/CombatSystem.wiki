@@ -20,7 +20,6 @@ To use this functionality, make use of `CollisionExceptionsComponent`. This comp
 * **Friction**  
 This functionality can be used to add friction to an entity. It differs from force because it will depend on the velocity of the entity and will become zero when the entity is at rest.  
 To use this functionality, make use of `FrictionComponent`. Use this component to specify the maximum applicable friction and the velocity barrier above which the frictional force will be equal to maximum friction and won't increase further.  
-  
 PS : This functionality has only been introduced but not defined. But will be defined in near future. As of now it does nothing.  
   
 # Misc  
