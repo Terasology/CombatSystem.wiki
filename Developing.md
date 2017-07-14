@@ -9,7 +9,7 @@ All four partitions have their own roles in the module which will be explained b
   
 ### Default  
 It contains the systems and functionalities that are common for every type of combat.  
-This group contains the code in the following packages packages:  
+This group contains the code in the following packages:  
 * _org.terasology.combatSystem.components_  
 * _org.terasology.combatSystem.event_  
 * _org.terasology.combatSystem.systems_  
@@ -18,14 +18,14 @@ For those who want to find out about the specific functionalities contained in t
   
 ### Hurting  
 It contains the systems and functionalities that are used for hurting an entity.  
-This group contains the code in the following packages packages:  
+This group contains the code in the following packages:  
 * _org.terasology.combatSystem.hurting_  
   
 For those who want to find out about the specific functionalities contained in this category: [Hurting](https://github.com/Terasology/CombatSystem/wiki/Developing/Hurting)  
   
 ### Physics  
 It contains the systems and functionalities that are used to define the physics rules/constraints that the weapons will follow in the game.    
-This group contains the code in the following packages packages:  
+This group contains the code in the following packages:  
 * _org.terasology.combatSystem.physics.components_  
 * _org.terasology.combatSystem.physics.event_  
 * _org.terasology.combatSystem.physics.systems_  
@@ -34,7 +34,7 @@ For those who want to find out about the specific functionalities contained in t
   
 ### Weapon Features  
 It contains the systems and functionalities to define the abilities of weapons in the game.  
-This group contains the code in the following packages packages:  
+This group contains the code in the following packages:  
 * _org.terasology.combatSystem.weaponFeatures.components_  
 * _org.terasology.combatSystem.weaponFeatures.event_  
 * _org.terasology.combatSystem.weaponFeatures.systems_  
