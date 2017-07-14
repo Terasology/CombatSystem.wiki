@@ -4,3 +4,4 @@ The CombatSystem module is responsible for introducing weapons and combat in the
 
 ## Developing  
 For those who want to create their own weapons/functionalities or just want to understand the structure of code:  
+https://github.com/Terasology/CombatSystem/wiki/Developing
