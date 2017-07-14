@@ -1,4 +1,4 @@
-## Abstract Structure  
+## Structure  
 The module has 3 distinctive partitions:  
 1. Default  
 2. Physics  
