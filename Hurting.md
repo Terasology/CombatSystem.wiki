@@ -14,4 +14,3 @@ This functionality can be used to hurt any entity that has `HealthComponent` wit
 To use this functionality, make use of `CritDamageComponent`. This component in a weapon will specify the chance for critical damage in percentage and a factor to which the original damage amount will be scaled to. Default for this factor is 2(during critical damage, the amount of damage will double) but it can be changed. Trigger the `HurtEvent` on the weapon whenever you wish to damage another entity, with the other entity/target info added to the `HurtEvent`. Note that `HurtingComponent` is necessary for the damage to be inflicted as the original amount of damage is stored in the `HurtingComponent` with the initially specified damage type.  
   
 # Misc  
-  
